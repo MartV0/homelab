@@ -59,6 +59,7 @@
     rust-analyzer
     typescript-language-server
     vue-language-server
+    texlab
 
     # formatters/linters
     black
