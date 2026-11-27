@@ -20,6 +20,7 @@
       python313Packages.pygments # needed for minted latex package
       texlivePackages.texments
       texlivePackages.unfonts-extra
+      ipe
     ];
 
     virtualisation.docker.rootless = {
