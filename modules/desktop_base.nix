@@ -165,6 +165,9 @@
   systemd.oomd = {
     enable = true;
     enableUserSlices = true;
+    settings.OOM = {
+      DefaultMemoryPressureLimit = "40%";
+    };
   };
 
   system.stateVersion = "24.11";
