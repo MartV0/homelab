@@ -107,7 +107,6 @@
       signal-desktop
       firefox
       ungoogled-chromium
-      floorp-bin
       gnucash
       kdePackages.filelight
       kdePackages.okular
