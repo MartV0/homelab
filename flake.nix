@@ -25,7 +25,7 @@
     createSystem = { hostname, system, modules }: nixpkgs.lib.nixosSystem rec {
         specialArgs = { 
           inherit flakePath inputs staticSite username agenix system hostname;
-          pkgs-unstable = import nixpkgs-unstable { inherit system; config.allowUnfree = true; };
+          pkgs-unstable = import nixpkgs-unstable { inherit system; config.allowUnfree = true;config.permittedInsecurePackages = [ "firefox-esr-140-bin-unwrapped-140.17.0esr" ]; };
         };
         inherit system modules;
       };

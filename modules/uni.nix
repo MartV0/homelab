@@ -1,4 +1,4 @@
-{ pkgs, lib, config, ... }:
+{ pkgs, pkgs-unstable, lib, config, ... }:
 {
   imports = [ ];
 
@@ -9,7 +9,6 @@
 
   config = lib.mkIf config.desktop.uni.enable {
     environment.systemPackages = with pkgs; [
-      zotero
       jetbrains.idea
       java-language-server
       jdk21
@@ -21,7 +20,7 @@
       texlivePackages.texments
       texlivePackages.unfonts-extra
       ipe
-    ];
+    ] ++ [ pkgs-unstable.zotero ];
 
     virtualisation.docker.rootless = {
       enable = true;
