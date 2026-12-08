@@ -4,6 +4,7 @@
     ./neovim.nix
     ./symlinks.nix
     ./desktop.nix
+    ./anyrun.nix
   ];
 
   config = {
