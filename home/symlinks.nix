@@ -7,6 +7,7 @@ in
   xdg.configFile = {
     activitywatch.source = "${dotfiles}/.config/activitywatch";
     alacritty.source = "${dotfiles}/.config/alacritty";
+    cava.source = "${dotfiles}/.config/cava";
     doom.source = "${dotfiles}/.config/doom";
     fish.source = "${dotfiles}/.config/fish";
     flameshot.source = "${dotfiles}/.config/flameshot";
