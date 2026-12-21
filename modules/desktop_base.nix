@@ -161,6 +161,8 @@
       nerd-fonts.jetbrains-mono
   ];
 
+  services.displayManager.defaultSession = lib.mkForce "niri";
+
   systemd.oomd = {
     enable = true;
     enableUserSlices = true;

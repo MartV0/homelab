@@ -9,7 +9,7 @@
 
   config = lib.mkIf config.desktop.uni.enable {
     environment.systemPackages = with pkgs; [
-      jetbrains.idea
+      intellij-idea
       java-language-server
       jdk21
       maven

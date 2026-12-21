@@ -13,8 +13,6 @@
         aspell
         aspellDicts.en
         aspellDicts.nl
-        aspellDicts.en-computers
-        aspellDicts.en-science
     ];
   };
 }
